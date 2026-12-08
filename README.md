@@ -29,23 +29,34 @@ Master of Computer Applications (MCA) candidate at **KLS Gogte Institute of Tech
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | Python, JavaScript (ES6+), SQL, HTML5, CSS3 |
+| **Languages** | Python, TypeScript, JavaScript (ES6+), SQL, HTML5, CSS3 |
 | **Backend & APIs** | FastAPI, Flask, Django, RESTful API Design |
-| **Frontend** | Vanilla JavaScript, Tailwind CSS, Chart.js, Responsive UI |
-| **Databases & Cloud** | MySQL, Firebase (Firestore & Auth) |
-| **Tools & AI** | Git, GitHub, VS Code, Local LLMs (Ollama), Prompt Engineering |
+| **Frontend** | React, Next.js, Tailwind CSS, three.js, Chart.js, Responsive UI |
+| **Databases & Cloud** | MySQL, PostgreSQL (Supabase, RLS), SQLite, Firebase (Firestore & Auth) |
+| **ML & AI** | scikit-learn, pandas, SHAP (explainable AI), Streamlit, Google Gemini API, Local LLMs (Ollama), Prompt Engineering |
+| **Tools** | Git, GitHub, VS Code |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 1. [Dragon Tattoos Studio Management System](https://github.com/Mayur-Bandekar01/Tattoo-studio-management-system)
+#### 1. [CyberShield AI](https://github.com/Mayur-Bandekar01/cybershield-AI)
+*AI Security Operations Center • Python, scikit-learn, SHAP, Scapy, Streamlit, Google Gemini*
+- Detects network attacks, website brute force, SQL injection and XSS using a RandomForest + IsolationForest model trained on UNSW-NB15, with SHAP explanations for every verdict.
+- A seven-agent pipeline led by a Gemini tool-calling investigator enriches incidents with AbuseIPDB threat intel, forecasts the attacker's next step with a MITRE ATT&CK kill-chain model, and writes PDF incident reports.
+
+#### 2. [RaktSetu: Blood Donor Network](https://github.com/Mayur-Bandekar01/RaktSetu)
+*Full-Stack Web App • Next.js 16, React 19, TypeScript, Supabase (PostgreSQL), Tailwind, three.js*
+- Phone-first app to find compatible donors nearby, register in under a minute, and post urgent requests that share to WhatsApp in one tap.
+- Secure REST API: shared Zod validation, Row Level Security with no public policies, scrypt-hashed PINs with lockout, and rate limiting; covered by unit tests and a 28-case API smoke test.
+
+#### 3. [Dragon Tattoos Studio Management System](https://github.com/Mayur-Bandekar01/Tattoo-studio-management-system)
 *Full-Stack Web Application • Python (Flask), MySQL, HTML/CSS*
 - Engineered a complete studio operations platform handling client appointments, artist scheduling, and service records.
 - Designed a normalized MySQL schema for reliable booking management and streamlined admin workflows.
 
 
-#### 2. [Personal Expense Tracker](https://github.com/Mayur-Bandekar01/expense-tracker)
+#### 4. [Personal Expense Tracker](https://github.com/Mayur-Bandekar01/expense-tracker)
 *Single-Page Application • JavaScript, Firebase, Chart.js*
 - Developed a real-time financial dashboard enabling users to log transactions, categorize budgets, and visualize spending trends.
 - Integrated Firebase for instant cloud synchronization and Chart.js for interactive analytics.
